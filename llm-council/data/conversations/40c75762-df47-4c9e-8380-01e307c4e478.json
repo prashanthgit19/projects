@@ -1,0 +1,20 @@
+{
+  "id": "40c75762-df47-4c9e-8380-01e307c4e478",
+  "created_at": "2026-01-12T14:46:12.980326",
+  "title": "New Conversation",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the best Text-to-SQL models"
+    },
+    {
+      "role": "assistant",
+      "stage1": [],
+      "stage2": [],
+      "stage3": {
+        "model": "google/gemini-3-pro-preview",
+        "response": "Error: Unable to generate final synthesis."
+      }
+    }
+  ]
+}
